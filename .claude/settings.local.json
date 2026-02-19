@@ -1,0 +1,39 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(start:*)",
+      "WebFetch(domain:07iiwshc01.ufs.sh)",
+      "Bash(curl:*)",
+      "Bash(dir:*)",
+      "Bash(npx next build:*)",
+      "Bash(npx next dev:*)",
+      "mcp__ide__getDiagnostics",
+      "Bash(netstat:*)",
+      "Bash(netstat.exe:*)",
+      "Bash(taskkill.exe:*)",
+      "WebFetch(domain:localhost)",
+      "Bash(powershell -Command:*)",
+      "Bash(powershell.exe -NoProfile -Command \"\\(Invoke-WebRequest -Uri ''http://localhost:3001'' -UseBasicParsing\\).Content.Substring\\(0,2000\\)\")",
+      "Bash(powershell.exe -NoProfile -Command \"\\(Invoke-WebRequest -Uri ''http://localhost:3001/_next/static/css/app/layout.css?v=1771376276725'' -UseBasicParsing\\).Content.Substring\\(0,3000\\)\")",
+      "Bash(powershell.exe -NoProfile -Command \"\\(Invoke-WebRequest -Uri ''http://localhost:3001/_next/static/css/app/layout.css?v=1771376276725'' -UseBasicParsing\\).Content\")",
+      "Bash(powershell.exe -NoProfile -Command '$css = \\(Invoke-WebRequest -Uri \"\"http://localhost:3001/_next/static/css/app/layout.css?v=1771376276725\"\" -UseBasicParsing\\).Content; $css.Contains\\(\"\"revvo-dark\"\"\\)')",
+      "Bash(powershell.exe -NoProfile -Command '$css = \\(Invoke-WebRequest -Uri \"\"http://localhost:3001/_next/static/css/app/layout.css?v=1771376276725\"\" -UseBasicParsing\\).Content; $css.Contains\\(\"\"section-container\"\"\\); $css.Contains\\(\"\"gradient-text\"\"\\); $css.Contains\\(\"\"btn-primary\"\"\\); $css.Contains\\(\"\"glass-card\"\"\\)')",
+      "Bash(powershell.exe -NoProfile -Command '\\(Get-Content \"\"C:\\\\Users\\\\rdeli\\\\Downloads\\\\revvo-LP-claude-claude-md-mlr77ix05xmvcob4-I7G5e\\\\revvo-LP-claude-claude-md-mlr77ix05xmvcob4-I7G5e\\\\node_modules\\\\framer-motion\\\\package.json\"\" | ConvertFrom-Json\\).version')",
+      "Bash(powershell.exe -NoProfile -Command \"Get-Process -Name node -ErrorAction SilentlyContinue | Stop-Process -Force\")",
+      "WebFetch(domain:www.revvo.tech)",
+      "Bash(powershell.exe -NoProfile -Command \"Invoke-WebRequest -Uri ''https://www.revvo.tech/'' -UseBasicParsing | Select-Object -ExpandProperty Content | Out-File -FilePath C:/Users/rdeli/Downloads/revvo-source.html -Encoding UTF8\")",
+      "Bash(powershell.exe -NoProfile -Command \"Invoke-WebRequest -Uri ''https://cdn.prod.website-files.com/675989cdcf6a2c3d6b921add/6759dd3d40e1d03347aab540_Revvo%20Pattern.svg'' -UseBasicParsing -OutFile ''C:/Users/rdeli/Downloads/revvo-LP-claude-claude-md-mlr77ix05xmvcob4-I7G5e/revvo-LP-claude-claude-md-mlr77ix05xmvcob4-I7G5e/public/revvo-pattern.svg''\")",
+      "Bash(powershell.exe -NoProfile -Command \"Invoke-WebRequest -Uri ''https://cdn.prod.website-files.com/675989cdcf6a2c3d6b921add/6759c7840c81242caa8805f8_Revvo-Logo-Branco.svg'' -UseBasicParsing -OutFile ''C:/Users/rdeli/Downloads/revvo-LP-claude-claude-md-mlr77ix05xmvcob4-I7G5e/revvo-LP-claude-claude-md-mlr77ix05xmvcob4-I7G5e/public/logo-revvo.svg''\")",
+      "WebFetch(domain:www.volt.io)",
+      "Bash(py:*)",
+      "Bash(echo:*)",
+      "Bash(taskkill:*)",
+      "Bash(gh auth:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
