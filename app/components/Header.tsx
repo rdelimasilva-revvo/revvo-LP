@@ -14,8 +14,9 @@ const productSubItems = [
 
 const navItems = [
   { label: 'Como funciona', href: '#como-funciona' },
+  { label: 'Duplicata', href: '/duplicata' },
   { label: 'Para CFOs', href: '#para-cfo' },
-  { label: 'Contato', href: '#contato' },
+  { label: 'Blog', href: '/blog' },
 ]
 
 const productNavItems = [

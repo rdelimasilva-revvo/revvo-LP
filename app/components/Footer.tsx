@@ -10,6 +10,7 @@ const footerLinks = [
       { label: 'Revvo Trade', href: '/produtos/trade' },
       { label: 'Revvo Collateral', href: '/produtos/collateral' },
       { label: 'Revvo Insights', href: '/produtos/insights' },
+      { label: 'Revvo Regulatory', href: '/produtos/regulatory' },
     ],
   },
   {
@@ -17,7 +18,6 @@ const footerLinks = [
     links: [
       { label: 'Para CFOs', href: '/#para-cfo' },
       { label: 'Como funciona', href: '/#como-funciona' },
-      { label: 'Regulatory', href: '/#plataforma' },
     ],
   },
   {
@@ -74,7 +74,9 @@ export default function Footer() {
             {/* Social icons */}
             <div className="flex items-center gap-3 mt-6 sm:mt-8">
               <a
-                href="#"
+                href="https://www.linkedin.com/company/revvotech/?viewAsMember=true"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-11 h-11 rounded-lg bg-white/10 hover:bg-revvo-accent/20 flex items-center justify-center text-revvo-text-secondary hover:text-revvo-accent transition-all duration-200"
                 aria-label="LinkedIn"
               >
@@ -126,31 +128,10 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="border-t border-revvo-border/30 mt-10 sm:mt-14 pt-6 sm:pt-8 flex flex-col items-start sm:flex-row sm:items-center justify-between gap-4">
+        <div className="border-t border-revvo-border/30 mt-10 sm:mt-14 pt-6 sm:pt-8">
           <p className="text-sm text-revvo-text-muted">
             Copyright &copy; {new Date().getFullYear()} Revvo &mdash; Todos os direitos reservados
           </p>
-          <div className="flex flex-col sm:flex-row sm:flex-wrap items-start sm:items-center gap-2 sm:gap-x-6 sm:gap-y-2 text-sm">
-            {bottomLinks.map((link) =>
-              link.href === '#' ? (
-                <span
-                  key={link.label}
-                  className="text-revvo-text-muted/50 cursor-default"
-                  title="Em breve"
-                >
-                  {link.label}
-                </span>
-              ) : (
-                <a
-                  key={link.label}
-                  href={link.href}
-                  className="text-revvo-text-muted hover:text-revvo-accent transition-colors duration-200"
-                >
-                  {link.label}
-                </a>
-              )
-            )}
-          </div>
         </div>
       </div>
     </footer>

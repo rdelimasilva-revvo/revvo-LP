@@ -42,9 +42,9 @@ export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null)
 
   return (
-    <section id="faq" className="relative py-16 sm:py-24 lg:py-32">
+    <section id="faq" className="relative py-12 sm:py-16 lg:py-24">
       <div className="section-container" ref={ref}>
-        <div className="text-center mb-10 sm:mb-16">
+        <div className="text-center mb-8 sm:mb-12">
           <motion.span
             initial={{ opacity: 0 }}
             animate={isInView ? { opacity: 1 } : {}}

@@ -1,6 +1,5 @@
 import Header from './components/Header'
 import Hero from './components/Hero'
-import CfoOutcomes from './components/CfoOutcomes'
 import WhyNow from './components/WhyNow'
 import Products from './components/Products'
 import AlwaysOnLayers from './components/AlwaysOnLayers'
@@ -8,7 +7,6 @@ import UseCases from './components/UseCases'
 import SocialProof from './components/SocialProof'
 import RevvoBanner from './components/RevvoBanner'
 import ClientsBanner from './components/ClientsBanner'
-import PartnersBanner from './components/PartnersBanner'
 import FAQ from './components/FAQ'
 import CtaForm from './components/CtaForm'
 import Footer from './components/Footer'
@@ -26,14 +24,12 @@ export default function Home() {
       <main id="main-content">
         <Hero />
         <ClientsBanner />
-        <CfoOutcomes />
         <WhyNow />
         <Products />
         <AlwaysOnLayers />
         <UseCases />
         <SocialProof />
         <RevvoBanner />
-        <PartnersBanner />
         <FAQ />
         <CtaForm />
       </main>

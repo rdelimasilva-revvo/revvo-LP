@@ -11,6 +11,7 @@ export interface ProductData {
   headline: string
   description: string
   features: ProductFeature[]
+  aiFeatures: ProductFeature[]
   gradient: string
   glowColor: string
   ctaHeadline: string
@@ -56,6 +57,23 @@ export const products: ProductData[] = [
         title: 'Múltiplos credores conectados',
         description:
           'Rede de credores pré-integrada para maximizar liquidez e competitividade nas negociações.',
+      },
+    ],
+    aiFeatures: [
+      {
+        title: 'Recomendação de spread em tempo real',
+        description:
+          'Agente analisa condições de mercado, histórico do sacado e volume para sugerir spreads otimizados automaticamente.',
+      },
+      {
+        title: 'Automação de matching credor-título',
+        description:
+          'IA conecta títulos ao credor com melhor fit (taxa, apetite, prazo), eliminando negociação manual.',
+      },
+      {
+        title: 'Alertas preditivos de liquidez',
+        description:
+          'Monitoramento contínuo que antecipa janelas de liquidez e sugere momentos ideais para negociação.',
       },
     ],
     gradient: 'from-revvo-accent to-revvo-softblue',
@@ -104,6 +122,23 @@ export const products: ProductData[] = [
           'Controle escritural completo das garantias com rastreabilidade e auditoria integradas.',
       },
     ],
+    aiFeatures: [
+      {
+        title: 'Scoring dinâmico de garantias',
+        description:
+          'Agente avalia e reclassifica garantias continuamente com base em comportamento de pagamento e dados de mercado.',
+      },
+      {
+        title: 'Otimização automática de colateral',
+        description:
+          'IA recomenda a melhor composição de garantias para maximizar valor e reduzir haircut.',
+      },
+      {
+        title: 'Detecção de oportunidades de PDD',
+        description:
+          'Identificação proativa de recebíveis elegíveis para recuperação de PDD com base em padrões históricos.',
+      },
+    ],
     gradient: 'from-revvo-softblue to-revvo-blue',
     glowColor: 'rgba(29, 81, 140, 0.2)',
     ctaHeadline: 'Quer operar garantias com controle total?',
@@ -150,6 +185,23 @@ export const products: ProductData[] = [
           'Fundação de dados estruturada para alimentar modelos preditivos de risco e inteligência artificial.',
       },
     ],
+    aiFeatures: [
+      {
+        title: 'Análise preditiva de inadimplência',
+        description:
+          'Modelo agêntico que monitora sinais de deterioração e antecipa defaults antes que ocorram.',
+      },
+      {
+        title: 'Recomendação de limite dinâmico',
+        description:
+          'Agente ajusta limites de crédito automaticamente com base em comportamento real do cliente e condições de mercado.',
+      },
+      {
+        title: 'Monitoramento contínuo de carteira',
+        description:
+          'Vigilância 24/7 da carteira com alertas inteligentes e recomendações de ação para o gestor.',
+      },
+    ],
     gradient: 'from-revvo-accent to-revvo-blue',
     glowColor: 'rgba(74, 144, 217, 0.15)',
     ctaHeadline: 'Quer tomar decisões de crédito com mais inteligência?',
@@ -194,6 +246,23 @@ export const products: ProductData[] = [
         title: 'Auditoria contínua',
         description:
           'Trilha de auditoria completa e imutável para cada operação, pronta para fiscalização e governança corporativa.',
+      },
+    ],
+    aiFeatures: [
+      {
+        title: 'Validação automática de compliance',
+        description:
+          'Agente verifica conformidade regulatória em cada operação antes da execução, sem intervenção humana.',
+      },
+      {
+        title: 'Reconciliação inteligente com registradoras',
+        description:
+          'IA identifica e resolve divergências entre registros internos e registradoras automaticamente.',
+      },
+      {
+        title: 'Auditoria preditiva',
+        description:
+          'Monitoramento contínuo que antecipa riscos regulatórios e sugere ações corretivas antes de fiscalizações.',
       },
     ],
     gradient: 'from-revvo-blue to-revvo-softblue',

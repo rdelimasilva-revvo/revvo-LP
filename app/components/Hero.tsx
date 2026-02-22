@@ -25,11 +25,19 @@ export default function Hero() {
       <div className="relative z-10 pt-24 sm:pt-32 pb-16 sm:pb-20 px-6 sm:px-10 lg:px-16 xl:px-24">
         <div className="max-w-2xl lg:max-w-2xl xl:max-w-3xl">
           <motion.div
-            initial={{ opacity: 0, width: 0 }}
-            animate={{ opacity: 1, width: 48 }}
-            transition={{ duration: 0.8, delay: 0.05 }}
-            className="h-0.5 bg-revvo-green/50 rounded-full mb-6"
-          />
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 0.05 }}
+            className="mb-6"
+          >
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-revvo-green/30 bg-revvo-green/10 text-revvo-green text-xs sm:text-sm font-semibold tracking-wide uppercase">
+              <span className="relative flex h-2 w-2">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-revvo-green opacity-75" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-revvo-green" />
+              </span>
+              Prontos para a Duplicata Escritural
+            </span>
+          </motion.div>
 
           <motion.h1
             initial={{ opacity: 0, y: 30 }}

@@ -5,14 +5,14 @@ import type { ProductData } from '../produtos/data'
 
 export default function ProductCta({ product }: { product: ProductData }) {
   return (
-    <section className="relative py-20 lg:py-28">
+    <section className="relative py-12 sm:py-16 lg:py-24">
       <div className="section-container">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="glass-card-static p-10 lg:p-16 text-center"
+          className="glass-card-static p-8 lg:p-12 text-center"
           style={{ boxShadow: `0 0 80px ${product.glowColor}` }}
         >
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold mb-4">

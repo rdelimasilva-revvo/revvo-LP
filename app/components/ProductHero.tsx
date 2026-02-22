@@ -6,7 +6,7 @@ import type { ProductData } from '../produtos/data'
 
 export default function ProductHero({ product }: { product: ProductData }) {
   return (
-    <section className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+    <section className="relative pt-28 pb-14 lg:pt-36 lg:pb-20 overflow-hidden">
       {/* Background glow */}
       <div
         className="absolute inset-0 opacity-40"

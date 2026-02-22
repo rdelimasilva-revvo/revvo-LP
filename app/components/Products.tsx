@@ -63,9 +63,9 @@ export default function Products() {
   const activeProduct = products.find((p) => p.id === activeTab)!
 
   return (
-    <section id="produtos" className="relative py-16 sm:py-24 lg:py-32 bg-white">
+    <section id="produtos" className="relative py-12 sm:py-16 lg:py-24 bg-white">
       <div className="section-container relative" ref={ref}>
-        <div className="text-center mb-10 sm:mb-16">
+        <div className="text-center mb-8 sm:mb-12">
           <motion.span
             initial={{ opacity: 0 }}
             animate={isInView ? { opacity: 1 } : {}}
@@ -99,7 +99,7 @@ export default function Products() {
           transition={{ delay: 0.3 }}
           role="tablist"
           aria-label="Produtos Revvo"
-          className="flex flex-wrap justify-center gap-2 mb-8 sm:mb-12"
+          className="flex flex-wrap justify-center gap-2 mb-6 sm:mb-10"
         >
           {products.map((product) => (
             <button

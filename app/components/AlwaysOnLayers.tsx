@@ -37,9 +37,9 @@ export default function AlwaysOnLayers() {
   const isInView = useInView(ref, { once: true, margin: '-100px' })
 
   return (
-    <section id="plataforma" className="relative py-16 sm:py-24 lg:py-32">
+    <section id="plataforma" className="relative py-12 sm:py-16 lg:py-24">
       <div className="section-container" ref={ref}>
-        <div className="text-center mb-10 sm:mb-16">
+        <div className="text-center mb-8 sm:mb-12">
           <motion.span
             initial={{ opacity: 0 }}
             animate={isInView ? { opacity: 1 } : {}}

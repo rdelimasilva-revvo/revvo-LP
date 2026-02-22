@@ -56,9 +56,10 @@ export default function UseCases() {
   const isInView = useInView(ref, { once: true, margin: '-100px' })
 
   return (
-    <section id="para-cfo" className="relative py-16 sm:py-24 lg:py-32 bg-white">
+    <section id="para-cfo" className="relative py-12 sm:py-16 lg:py-24 bg-white">
       <div className="section-container relative" ref={ref}>
-        <div className="text-center mb-10 sm:mb-16">
+        {/* Merged header from CfoOutcomes + UseCases */}
+        <div className="max-w-3xl mx-auto text-center mb-8 sm:mb-12">
           <motion.span
             initial={{ opacity: 0 }}
             animate={isInView ? { opacity: 1 } : {}}
@@ -75,18 +76,26 @@ export default function UseCases() {
             Impacto financeiro de operar crédito como{' '}
             <span className="gradient-text">infraestrutura.</span>
           </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={isInView ? { opacity: 1, y: 0 } : {}}
+            transition={{ delay: 0.2 }}
+            className="text-sm sm:text-base text-gray-600 leading-relaxed"
+          >
+            Bancos, fintechs e times internos resolvem partes do problema de forma isolada. A Revvo foi construída para ser a infraestrutura que unifica essa operação.
+          </motion.p>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 max-w-5xl mx-auto">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 max-w-5xl mx-auto">
           {outcomes.map((item, i) => (
             <motion.div
               key={i}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ delay: 0.1 * i + 0.3 }}
-              className="bg-gray-50 border border-gray-200 rounded-2xl p-5 sm:p-6 group transition-all duration-300 hover:border-revvo-accent/30 hover:shadow-lg"
+              className="bg-gray-50 border border-gray-200 rounded-2xl p-5 sm:p-6 transition-colors duration-200 hover:border-revvo-accent/30"
             >
-              <div className="w-11 h-11 rounded-lg bg-revvo-accent/10 border border-revvo-accent/20 flex items-center justify-center text-revvo-accent mb-3 sm:mb-4 group-hover:bg-revvo-accent/20 transition-colors">
+              <div className="w-10 h-10 rounded-lg bg-revvo-accent/10 flex items-center justify-center text-revvo-accent mb-3">
                 {item.icon}
               </div>
               <h3 className="text-base font-semibold text-revvo-dark mb-2">
@@ -103,7 +112,7 @@ export default function UseCases() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ delay: 0.8 }}
-          className="text-center mt-10 sm:mt-14"
+          className="text-center mt-8 sm:mt-12"
         >
           <a href="#contato" className="btn-primary">
             Agendar uma conversa

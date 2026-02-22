@@ -5,7 +5,8 @@ import { products, getProductBySlug } from '../data'
 import Header from '../../components/Header'
 import ProductHero from '../../components/ProductHero'
 import ProductFeatures from '../../components/ProductFeatures'
-import ProductCta from '../../components/ProductCta'
+import CtaForm from '../../components/CtaForm'
+import RegulatoryDiagram from '../../components/RegulatoryDiagram'
 import Footer from '../../components/Footer'
 
 export function generateStaticParams() {
@@ -47,11 +48,12 @@ export default function ProductPage({
       <Header variant="product" />
       <main id="main-content">
         <ProductHero product={product} />
+        {product.slug === 'regulatory' && <RegulatoryDiagram />}
         <ProductFeatures product={product} />
-        <ProductCta product={product} />
+        <CtaForm />
 
         {/* Navigation to other products */}
-        <section className="relative py-16 sm:py-24 border-t border-revvo-border/20">
+        <section className="relative py-12 sm:py-16 border-t border-revvo-border/20">
           <div className="section-container">
             <h3 className="text-lg font-semibold text-revvo-text-secondary mb-6">
               Conheça também

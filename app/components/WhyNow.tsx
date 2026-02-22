@@ -28,95 +28,63 @@ export default function WhyNow() {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, margin: '-100px' })
 
-  const refSteps = useRef(null)
-  const isStepsInView = useInView(refSteps, { once: true, margin: '-100px' })
-
   return (
-    <>
-      {/* Section 3 — Por que agora */}
-      <section className="relative py-16 sm:py-24 lg:py-32">
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-revvo-navy/30 to-transparent" />
+    <section id="como-funciona" className="relative py-12 sm:py-16 lg:py-24">
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-revvo-navy/20 to-transparent" />
 
-        <div className="section-container relative" ref={ref}>
-          <div className="max-w-3xl mx-auto text-center">
-            <motion.span
-              initial={{ opacity: 0 }}
-              animate={isInView ? { opacity: 1 } : {}}
-              className="section-badge mb-4 inline-block"
-            >
-              Por que agora
-            </motion.span>
-            <motion.h2
+      <div className="section-container relative" ref={ref}>
+        <div className="max-w-3xl mx-auto text-center mb-8 sm:mb-12">
+          <motion.span
+            initial={{ opacity: 0 }}
+            animate={isInView ? { opacity: 1 } : {}}
+            className="section-badge mb-4 inline-block"
+          >
+            Como funciona
+          </motion.span>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            animate={isInView ? { opacity: 1, y: 0 } : {}}
+            transition={{ delay: 0.1 }}
+            className="section-title mb-4"
+          >
+            Três camadas que operam{' '}
+            <span className="gradient-text">em conjunto.</span>
+          </motion.h2>
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={isInView ? { opacity: 1, y: 0 } : {}}
+            transition={{ delay: 0.2 }}
+            className="text-sm sm:text-base lg:text-lg text-revvo-text-secondary leading-relaxed"
+          >
+            O novo marco regulatório de 2026 exige infraestrutura com mensageria nativa, trilha de auditoria e compliance embutido — não como camada adicional, mas como fundação.
+          </motion.p>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-4 sm:gap-5">
+          {steps.map((step, idx) => (
+            <motion.div
+              key={step.number}
               initial={{ opacity: 0, y: 20 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ delay: 0.1 }}
-              className="section-title mb-4 sm:mb-6"
+              transition={{ delay: 0.3 + idx * 0.1 }}
+              className="glass-card-static p-5 sm:p-7 relative overflow-hidden"
             >
-              O novo marco regulatório de 2026 eleva o padrão de{' '}
-              <span className="gradient-text">integração exigido.</span>
-            </motion.h2>
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              animate={isInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ delay: 0.2 }}
-              className="text-base sm:text-lg lg:text-xl text-revvo-text-secondary leading-relaxed"
-            >
-              A digitalização do lastro de recebíveis e os novos requisitos de domicílio bancário tornam conectores superficiais insuficientes. Empresas que operam crédito B2B em escala precisarão de infraestrutura com{' '}
-              <strong className="text-white">mensageria nativa, trilha de auditoria e compliance embutido</strong> — não como camada adicional, mas como fundação.
-            </motion.p>
-          </div>
+              <span className="text-4xl sm:text-5xl font-bold text-revvo-green/15 absolute top-4 right-5">
+                {step.number}
+              </span>
+              <div className="absolute top-0 left-6 right-6 h-px bg-gradient-to-r from-transparent via-revvo-green/20 to-transparent" />
+              <div className="relative">
+                <h3 className="text-base sm:text-lg font-bold text-white mb-2 pr-10">
+                  {step.title}
+                </h3>
+                <p className="text-sm text-revvo-text-secondary leading-relaxed">
+                  {step.description}
+                </p>
+              </div>
+            </motion.div>
+          ))}
         </div>
-      </section>
-
-      {/* Section 4 — Como funciona */}
-      <section id="como-funciona" className="relative py-16 sm:py-24 lg:py-32">
-        <div className="section-container" ref={refSteps}>
-          <div className="text-center mb-10 sm:mb-16">
-            <motion.span
-              initial={{ opacity: 0 }}
-              animate={isStepsInView ? { opacity: 1 } : {}}
-              className="section-badge mb-4 inline-block"
-            >
-              Como funciona
-            </motion.span>
-            <motion.h2
-              initial={{ opacity: 0, y: 20 }}
-              animate={isStepsInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ delay: 0.1 }}
-              className="section-title mb-4"
-            >
-              Três camadas que operam{' '}
-              <span className="gradient-text">em conjunto.</span>
-            </motion.h2>
-          </div>
-
-          <div className="grid md:grid-cols-3 gap-4 sm:gap-6">
-            {steps.map((step, idx) => (
-              <motion.div
-                key={step.number}
-                initial={{ opacity: 0, y: 30 }}
-                animate={isStepsInView ? { opacity: 1, y: 0 } : {}}
-                transition={{ delay: 0.2 + idx * 0.15 }}
-                className="glass-card-static p-5 sm:p-8 relative overflow-hidden"
-              >
-                <span className="text-4xl sm:text-5xl font-bold text-revvo-green/20 absolute top-4 right-5">
-                  {step.number}
-                </span>
-                {/* Green top accent line */}
-                <div className="absolute top-0 left-6 right-6 h-px bg-gradient-to-r from-transparent via-revvo-green/30 to-transparent" />
-                <div className="relative">
-                  <h3 className="text-base sm:text-lg font-bold text-white mb-3 pr-10">
-                    {step.title}
-                  </h3>
-                  <p className="text-sm text-revvo-text-secondary leading-relaxed">
-                    {step.description}
-                  </p>
-                </div>
-              </motion.div>
-            ))}
-          </div>
-        </div>
-      </section>
-    </>
+      </div>
+    </section>
   )
 }

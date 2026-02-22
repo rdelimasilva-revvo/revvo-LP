@@ -37,27 +37,27 @@
     @apply inline-flex items-center justify-center px-5 py-3 sm:px-8 sm:py-4 text-sm sm:text-base font-semibold
            bg-gradient-to-r from-revvo-accent to-revvo-softblue
            text-white rounded-xl
-           transition-all duration-300
-           hover:shadow-[0_0_30px_rgba(74,144,217,0.35)]
-           hover:scale-[1.02] active:scale-[0.98];
+           transition-all duration-200
+           hover:shadow-[0_0_24px_rgba(74,144,217,0.3)]
+           active:scale-[0.98];
   }
 
   .btn-secondary {
     @apply inline-flex items-center justify-center px-5 py-3 sm:px-8 sm:py-4 text-sm sm:text-base font-semibold
            border border-revvo-border text-revvo-text-primary rounded-xl
-           bg-revvo-card/50 backdrop-blur-sm
-           transition-all duration-300
+           bg-revvo-card/50
+           transition-all duration-200
            hover:border-revvo-accent/50 hover:bg-revvo-card;
   }
 
   .glass-card {
-    @apply bg-revvo-card/60 backdrop-blur-md border border-revvo-border
-           rounded-2xl transition-all duration-300
-           hover:border-revvo-accent/30 hover:bg-revvo-card/80;
+    @apply bg-revvo-card/50 border border-revvo-border/80
+           rounded-2xl transition-colors duration-200
+           hover:border-revvo-accent/30;
   }
 
   .glass-card-static {
-    @apply bg-revvo-card/60 backdrop-blur-md border border-revvo-border rounded-2xl;
+    @apply bg-revvo-card/50 border border-revvo-border/80 rounded-2xl;
   }
 
   .section-badge {
@@ -81,11 +81,11 @@
 
 /* Glow effects */
 .glow-accent {
-  box-shadow: 0 0 40px rgba(74, 144, 217, 0.25);
+  box-shadow: 0 0 30px rgba(74, 144, 217, 0.2);
 }
 
 .glow-blue {
-  box-shadow: 0 0 40px rgba(29, 81, 140, 0.2);
+  box-shadow: 0 0 30px rgba(29, 81, 140, 0.15);
 }
 
 
@@ -109,25 +109,10 @@
   }
 }
 
-@keyframes marquee-scroll-reverse {
-  0% {
-    transform: translateX(-50%);
-  }
-  100% {
-    transform: translateX(0);
-  }
-}
-
 .marquee-track {
   display: flex;
   width: max-content;
   animation: marquee-scroll 25s linear infinite;
-}
-
-.marquee-track-reverse {
-  display: flex;
-  width: max-content;
-  animation: marquee-scroll-reverse 25s linear infinite;
 }
 
 /* Scrollbar styling */
